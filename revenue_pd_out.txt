@@ -1,0 +1,8 @@
+Optimal Project Schedule:
+Day	Project Type
+1	none
+2	construction
+3	repairs
+4	repairs
+
+Total Revenue: 7000

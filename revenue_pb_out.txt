@@ -1,0 +1,8 @@
+DP Table:
+Day	None	Repairs	Construction
+1	0	1000	500
+2	1000	1100	5000
+3	5000	6000	1500
+4	6000	7000	5100
+
+Optimal Revenue: 7000
